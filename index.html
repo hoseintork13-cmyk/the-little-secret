@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFFDFA">
+  <title>The Little Secret — یک قصه موسیقایی برای تو</title>
+  <meta name="description" content="یک جهان کوچک با ۹ قطعه موسیقی اختصاصی، ۹ پاکت مهروموم‌شده و یک راز، ساخته شده فقط برای تو.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Little Secret — یک قصه موسیقایی برای تو">
+  <meta property="og:description" content="بعضی رازها را نمی‌شود با کلمات گفت... ۹ قطعه موسیقی اختصاصی و ۹ پاکت، فقط برای تو.">
+  <meta property="og:image" content="assets/images/00.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fffdfa'/%3E%3Ccircle cx='32' cy='32' r='24' fill='%23b89552'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-size='26' fill='%23fffdfa'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Vazirmatn:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- قفل ورود اختصاصی -->
+  <div class="lock-gate" id="lockGate" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+    <div class="lock-card" id="lockCard">
+      <span class="corner-ornament tl" aria-hidden="true"></span>
+      <span class="corner-ornament tr" aria-hidden="true"></span>
+      <span class="corner-ornament bl" aria-hidden="true"></span>
+      <span class="corner-ornament br" aria-hidden="true"></span>
+
+      <div class="lock-emblem" aria-hidden="true">✦</div>
+      <div class="eyebrow" dir="ltr">A PRIVATE KEEPSAKE &nbsp;·&nbsp; FOR YOU ONLY</div>
+      <h2 id="lockTitle">این جهان کوچک،<br><em>یک رمز دارد.</em></h2>
+      <p class="lock-desc">برای گشودن دروازهٔ قصه، رمز اختصاصی‌ات را وارد کن.</p>
+
+      <form class="lock-form" id="lockForm" autocomplete="off">
+        <input
+          type="password"
+          id="lockInput"
+          class="lock-input"
+          inputmode="numeric"
+          maxlength="10"
+          placeholder="••••••"
+          aria-label="رمز ورود"
+          required
+          autofocus
+        >
+        <p class="lock-error" id="lockError" role="alert" aria-live="polite"></p>
+        <button class="primary lock-submit" type="submit">
+          <span>گشودن دروازهٔ قصه</span>
+          <span class="btn-arrow" aria-hidden="true">←</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#intro" id="brandHome" aria-label="The Little Secret">THE LITTLE SECRET <span>✦</span></a>
+    <div class="topbar-actions">
+      <button class="sound-toggle" id="soundToggle" type="button" aria-label="روشن یا خاموش کردن صدا" aria-pressed="false">
+        <span class="sound-icon" id="soundIcon">♫</span>
+        <span class="sound-label" id="soundLabel">صدا روشن</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ۱. صفحه آغازین با پاکت شماره 00 -->
+    <section class="screen active" id="intro" aria-labelledby="introHeading">
+      <div class="moon" aria-hidden="true"></div>
+      <div class="envelope-wrap">
+        <div class="eyebrow" dir="ltr">CHAPTER 00 &nbsp;·&nbsp; A SECRET FOR YOU</div>
+
+        <div class="envelope-stage" id="envelopeStage" role="button" tabindex="0" aria-label="باز کردن پاکت نامه آغازین">
+          <div class="envelope-card" id="introEnvelopeCard">
+            <div class="envelope-photo-frame">
+              <img
+                src="assets/images/00.jpg"
+                alt="پاکت نامه مهر و موم شده با موم طلایی روی یک کتاب قدیمی"
+                class="envelope-photo"
+              >
+              <div class="envelope-shimmer" aria-hidden="true"></div>
+            </div>
+            <div class="envelope-flap-overlay" aria-hidden="true"></div>
+            <div class="wax-seal" id="introWaxSeal" aria-hidden="true">
+              <span class="wax-seal-ring">✦</span>
+            </div>
+          </div>
+          <span class="envelope-hint">برای شکستن مهر طلایی، روی پاکت کلیک کن</span>
+        </div>
+
+        <p class="intro-line">بعضی رازها را نمی‌شود با کلمات گفت...</p>
+        <h1 id="introHeading">یک جهان کوچک،<br><em>برای تو.</em></h1>
+        <p class="subline">۹ قطعه موسیقی اختصاصی &nbsp;·&nbsp; ۹ فصل و پاکت &nbsp;·&nbsp; یک راز</p>
+        <button class="primary" id="openLetter" type="button">
+          <span>مهر نامه را باز کن</span>
+          <span class="btn-arrow" aria-hidden="true">←</span>
+        </button>
+      </div>
+      <div class="bottom-note">با عشق ساخته شده، فقط برای تو</div>
+    </section>
+
+    <!-- ۲. نامه آغازین قبل از ورود به کتاب -->
+    <section class="screen letter-screen" id="letter" aria-labelledby="letterHeading">
+      <div class="paper">
+        <span class="corner-ornament tl" aria-hidden="true"></span>
+        <span class="corner-ornament tr" aria-hidden="true"></span>
+        <span class="corner-ornament bl" aria-hidden="true"></span>
+        <span class="corner-ornament br" aria-hidden="true"></span>
+
+        <div class="paper-top">✦ &nbsp; نامه‌ای از یک جای دور &nbsp; ✦</div>
+        <p class="letter-kicker">برای تو که...</p>
+        <h2 id="letterHeading">گاهی یک نفر،<br>خودش تمامِ دنیای جادوست.</h2>
+        <div class="ornament" aria-hidden="true">❧</div>
+        <p>مدت‌هاست تکه‌های کوچکی از تو را در ذهنم جمع می‌کنم؛<br>لبخندت، خیال‌پردازی‌هایت، قصه‌ها، رنگ‌ها و چیزهای کوچکی که شاید خودت هم متوجه‌شان نباشی.</p>
+        <p>بعد، این تکه‌ها کم‌کم تبدیل شدند به یک کتاب و یک دنیا.<br>دنیایی با نُه پاکت و نُه ملودی که می‌توانی برگ‌به‌برگ ورق بزنی، گوش کنی و خودت را در تمام لحظه‌هایش پیدا کنی.</p>
+        <p class="letter-sign">این قصه، برای توست.</p>
+        <button class="primary" id="enterBook" type="button">
+          <span>گشودن کتاب و ورود به قصه</span>
+          <span class="btn-arrow" aria-hidden="true">←</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ۳. کتابخانه خاطره‌ها: کتاب تعاملی، پاکت‌های فصل‌ها و پخش‌کننده موسیقی -->
+    <section class="screen library-screen" id="library" aria-labelledby="libraryHeading">
+      <div class="library-heading">
+        <div class="eyebrow" dir="ltr">THE ENCHANTED SONGBOOK &nbsp;·&nbsp; NINE CHAPTERS</div>
+        <h2 id="libraryHeading">نه فصل از <em>تو</em></h2>
+        <p>پاکت هر فصل را بگشا، برگ‌های کتاب را ورق بزن و به موسیقیِ آن گوش بسپار.</p>
+      </div>
+
+      <div class="chapter-layout">
+        <!-- صفحه کتاب باز و کاور فصل -->
+        <div class="book-showcase">
+          <div class="storybook-frame" id="storybookFrame">
+            <div class="book-spine" aria-hidden="true"></div>
+            <div class="book-page" id="bookPage">
+              <div class="page-header">
+                <span class="page-chapter-badge" id="pageChapterBadge">فصل اول</span>
+                <span class="page-roman" id="pageRoman" dir="ltr">CHAPTER 01 / 09</span>
+              </div>
+
+              <div class="chapter-art" id="chapterArt">
+                <img
+                  id="chapterCoverImg"
+                  class="chapter-cover-img"
+                  src="assets/images/01.jpg"
+                  alt="کاور فصل اول"
+                >
+
+                <!-- پوشش پاکت مهروموم‌شده برای فصل‌هایی که هنوز باز نشده‌اند -->
+                <div class="chapter-envelope-veil" id="chapterEnvelopeVeil">
+                  <div class="mini-envelope">
+                    <img
+                      id="chapterEnvelopeImg"
+                      class="mini-envelope-photo"
+                      src="assets/images/envelopes/envelope-01.jpg"
+                      alt="پاکت نامه مهروموم‌شده فصل"
+                    >
+                    <div class="mini-envelope-flap" aria-hidden="true"></div>
+                    <div class="mini-wax-seal" id="chapterSealNum">01</div>
+                  </div>
+                  <p class="veil-title" id="veilTitle">پاکت فصل اول</p>
+                  <small class="veil-sub">برای دیدن تصویر و شنیدن این قطعه، مهر پاکت را باز کن</small>
+                  <button class="unseal-btn" id="unsealChapterBtn" type="button">باز کردن پاکت و پخش قطعه ✦</button>
+                </div>
+              </div>
+
+              <div class="page-caption-area">
+                <h3 class="page-track-title" id="artTrackTitle" dir="ltr">A Forgotten Magical Love Story</h3>
+                <div class="art-caption" id="artCaption">فصل ۱ · آغاز یک قصه جادویی</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- دکمه‌های ورق زدن کتاب -->
+          <div class="book-pagination" aria-label="ورق زدن برگه‌های کتاب">
+            <button class="page-turn-btn" id="prevPageBtn" type="button">
+              <span aria-hidden="true">→</span>
+              <span>برگ قبلی</span>
+            </button>
+            <span class="page-indicator" id="pageIndicator">برگ ۱ از ۹</span>
+            <button class="page-turn-btn" id="nextPageBtn" type="button">
+              <span>برگ بعدی</span>
+              <span aria-hidden="true">←</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- فهرست ۹ فصل و پاکت‌ها -->
+        <div class="chapters-panel">
+          <div class="chapters-panel-header">
+            <span>فهرست فصل‌ها و پاکت‌ها</span>
+            <small id="unlockedCount">۰ از ۹ پاکت گشوده شده</small>
+          </div>
+          <div class="chapter-list" id="chapterList" role="list"></div>
+
+          <div class="final-page-cta">
+            <button class="quiet-link" id="lastPage" type="button">
+              <span>✦ ورق زدن به آخرین صفحه کتاب (پیام پایانی)</span>
+              <span class="btn-arrow" aria-hidden="true">←</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- نوار پخش موسیقی کامل -->
+      <div class="player" role="region" aria-label="پخش‌کننده موسیقی">
+        <div class="now-playing">
+          <span class="playing-dot" id="playingDot" aria-hidden="true"></span>
+          <div class="now-playing-text">
+            <small id="playerStatusText">آماده پخش</small>
+            <strong id="trackTitle" dir="ltr">A Forgotten Magical Love Story</strong>
+          </div>
+          <button class="retry-audio-btn" id="retryAudioBtn" type="button" hidden>تلاش مجدد</button>
+        </div>
+
+        <div class="player-center">
+          <div class="player-controls">
+            <button id="prevTrack" type="button" aria-label="قطعه قبلی" title="قطعه قبلی">⏮</button>
+            <button class="play-button" id="playPause" type="button" aria-label="پخش یا توقف" title="پخش / توقف">▶</button>
+            <button id="nextTrack" type="button" aria-label="قطعه بعدی" title="قطعه بعدی">⏭</button>
+          </div>
+          <div class="timeline">
+            <span id="currentTime" aria-label="زمان سپری‌شده">۰:۰۰</span>
+            <input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="نوار پیشرفت موسیقی">
+            <span id="duration" aria-label="مدت کل قطعه">۰:۰۰</span>
+          </div>
+        </div>
+
+        <div class="volume-controls" aria-label="کنترل میزان صدا">
+          <button class="mute-btn" id="playerMuteBtn" type="button" aria-label="قطع یا وصل صدا" title="قطع / وصل صدا">🔊</button>
+          <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.85" aria-label="میزان صدا">
+        </div>
+
+        <audio id="audio" preload="metadata"></audio>
+      </div>
+    </section>
+
+    <!-- ۴. صفحه پایانی: پرتره و پیام عاشقانه نهایی -->
+    <section class="screen ending-screen" id="ending" aria-labelledby="endingRevealTitle">
+      <div class="ending-stars" aria-hidden="true">✦　·　✧　　·　✦</div>
+      <div class="eyebrow" dir="ltr">THE FINAL PAGE &nbsp;·&nbsp; YOU</div>
+      <h2 class="ending-pretitle">فکر می‌کردم دارم<br>یک دنیای جادویی می‌سازم...</h2>
+      <p class="ending-lead">اما هر گوشه‌اش از چیزی ساخته شده بود که مرا یاد تو می‌انداخت.</p>
+
+      <div class="portrait-frame">
+        <div class="portrait-inner">
+          <img
+            src="assets/images/portrait.jpg"
+            alt="پرتره اختصاصی پایانی"
+            class="portrait-img"
+            id="finalPortraitImg"
+          >
+        </div>
+      </div>
+
+      <h1 class="reveal-title" id="endingRevealTitle">آخرین صفحه،<br><em>همیشه تو بودی.</em></h1>
+
+      <blockquote class="final-dedication" dir="rtl" lang="fa">
+        <p>تمام این آلبوم را با یادِ تو ساختم.</p>
+        <p>هر ملودی مرا یاد تو می‌انداخت،<br>و هر نت، تکه‌ای از تو را در خود داشت...</p>
+        <p>اما هیچ ملودی، هیچ تصویر و هیچ واژه‌ای<br>هرگز نمی‌تواند زیبایی و شکوهِ تو را در قاب بگیرد.</p>
+        <p>چون هیچ‌چیز در تمام این دنیا<br>هرگز به زیباییِ تو نخواهد بود.</p>
+      </blockquote>
+
+      <div class="signature">با تمامِ عشق و مهر <span>♡</span></div>
+
+      <div class="ending-actions">
+        <button class="secondary-btn" id="backToLibrary" type="button">بازگشت به کتابخانه موسیقی</button>
+        <button class="restart" id="restart" type="button">از اول ورق بزن</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
